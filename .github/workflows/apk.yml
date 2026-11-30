@@ -20,6 +20,9 @@ jobs:
         env:
           KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
           KS_PASS: ${{ secrets.KS_PASS }}
+          PWA_KEYSTORE_B64: ${{ secrets.PWA_KEYSTORE_B64 }}
+          PWA_KS_PASS: ${{ secrets.PWA_KS_PASS }}
+          PWA_KEY_PASS: ${{ secrets.PWA_KEY_PASS }}
       - name: Publish built APK (signing key only in encrypted form)
         run: |
           mkdir -p out-apk && mv al-mustashar-*.apk out-apk/

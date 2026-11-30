@@ -27,7 +27,7 @@ npx cap add android >/dev/null
 npx cap sync android >/dev/null
 # 2) version + camera permission (label scanning) + icons
 G=android/app/build.gradle
-sed -i "s/versionCode [0-9]*/versionCode ${VERSION_CODE:-6}/; s/versionName \"[^\"]*\"/versionName \"${VER}\"/" "$G"
+sed -i "s/versionCode [0-9]*/versionCode ${VERSION_CODE:-7}/; s/versionName \"[^\"]*\"/versionName \"${VER}\"/" "$G"
 M=android/app/src/main/AndroidManifest.xml
 sed -i 's#<uses-permission android:name="android.permission.INTERNET" />#<uses-permission android:name="android.permission.INTERNET" />\n    <uses-permission android:name="android.permission.CAMERA" />\n    <uses-feature android:name="android.hardware.camera" android:required="false" />#' "$M"
 grep -q 'permission.CAMERA' "$M" || { echo "camera permission not inserted"; exit 1; }
@@ -51,7 +51,15 @@ BT="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)"
 # 4) signing: the owner's release key from GitHub Secrets (KEYSTORE_B64, KS_PASS). Without them a throw-away key is used and the
 #    file is named *-TEMPKEY.apk: it must NOT be published (updates need the same key every time).
 OUT="$ROOT/al-mustashar-${VER}.apk"
-if [ -n "${KEYSTORE_B64:-}" ] && [ -n "${KS_PASS:-}" ]; then
+KALIAS=mustashar; KPW=""
+if [ -n "${PWA_KEYSTORE_B64:-}" ] && [ -n "${PWA_KS_PASS:-}" ]; then
+  # the original PWABuilder key (the one Uptodown's first upload was signed with); alias is read from the keystore
+  printf '%s' "$PWA_KEYSTORE_B64" | tr -d '[:space:]' | base64 -d > mustashar-release.jks
+  PW="$PWA_KS_PASS"; KPW="${PWA_KEY_PASS:-$PWA_KS_PASS}"; TEMPKEY=0
+  KALIAS="$(keytool -list -keystore mustashar-release.jks -storepass "$PW" 2>/dev/null | awk -F, '/PrivateKeyEntry/{print $1; exit}')"
+  [ -n "$KALIAS" ] || { echo "PWA keystore: could not read alias (wrong store password?)"; exit 1; }
+  echo "Signing with the PWABuilder key (alias read from keystore)"
+elif [ -n "${KEYSTORE_B64:-}" ] && [ -n "${KS_PASS:-}" ]; then
   printf '%s' "$KEYSTORE_B64" | base64 -d > mustashar-release.jks
   PW="$KS_PASS"; TEMPKEY=0
 else
@@ -61,7 +69,8 @@ else
     -keyalg RSA -keysize 4096 -validity 10000 -dname "CN=Abubakr Altashani, C=LY" >/dev/null 2>&1
 fi
 "$BT/zipalign" -p -f 4 "$UNS" aligned.apk
-"$BT/apksigner" sign --ks mustashar-release.jks --ks-pass "pass:$PW" --key-pass "pass:$PW" --ks-key-alias mustashar --out "$OUT" aligned.apk
+"$BT/apksigner" sign --ks mustashar-release.jks --ks-pass "pass:$PW" --key-pass "pass:${KPW:-$PW}" --ks-key-alias "$KALIAS" --out "$OUT" aligned.apk
 "$BT/apksigner" verify --print-certs "$OUT" | head -4
+"$BT/apksigner" verify --print-certs "$OUT" | grep -i "SHA-256 digest" | head -1
 rm -f mustashar-release.jks
 ls -la "$ROOT"/*.apk

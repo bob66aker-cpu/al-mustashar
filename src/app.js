@@ -517,9 +517,9 @@
   const DATA_SHA256 = {
     'data/libya-248.json':     'b6850e0381fda847b0bc4b30096d35847b91e626587647dd79ef80ea04cbacd5',
     'data/libya-500.json':     '08b852cb1ac8f438e5f960936bae9b525ec8057ff5e3f61cd1062f44ba23ae14',
-    'data/eu.json':            '97eccbca4f6840079e6260ec944dc18a435ba3f7543515299ad4d4ec81ac852d',
-    'data/epa.json':           '06017a0e1ecabcd0a7c542803bc979c8a0e606fa2800a06c698a06ac1b39cbba',
-    'data/epa-cancelled.json': '1ff9d6e087c78b3aa667699f68e3085bec2aa72b94ea9f9e1eb3314a41219b88',
+    'data/eu.json':            '70bc0ebf8eefa7b6d8f93aeb117e24dcff4dfdaa4ea0115c2cbdecbf2bf2094d',
+    'data/epa.json':           'bbf6559fd6945b2b7a3c20c9e60713b3e0c79b72321bf03489e6728485b2f225',
+    'data/epa-cancelled.json': '1d85cd3e245ad171af7208865aef4c156cde1c6682929c9f66ca0613790d62e5',
     'data/reference.json':      'f370145a0016cc14a1352305b3f4c53222a88f83b4e9277ad11aacb92b0d5924'
   };
 

@@ -7,15 +7,15 @@
   "license": "CC-BY-3.0-AU",
   "license_url": "https://creativecommons.org/licenses/by/3.0/au/",
   "attribution_en": "Contains information licensed under the Creative Commons Attribution 3.0 Australia licence.",
-  "retrieved_date": "2026-11-08",
+  "retrieved_date": "2026-12-01",
   "count": 2697,
-  "registered": 2471,
+  "registered": 2472,
   "cas_present": 0,
   "cas_note": "PUBCRIS does not publish CAS numbers; the field is left empty on purpose",
   "optional": true,
   "built_with": "scripts/build-australia.mjs",
   "schema": "name,name_norm,cas,cas_norm,status,status_raw,category,source,products,registered_products,row",
-  "sha256": "c1a29dcef9e1beaf79d7a4826d80f2b1672eb3dab325dc50ed3cc7c7c62ecb63"
+  "sha256": "08c901f9f7cb332f7235be6e827e29d0810c60d7200b35904f10d01391027a17"
  },
  "rows": [
   {
@@ -154,8 +154,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / GROWTH REGULATOR / HERBICIDE",
    "source": "australia",
-   "products": 300,
-   "registered_products": 230,
+   "products": 302,
+   "registered_products": 231,
    "row": 10
   },
   {
@@ -406,8 +406,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HOUSEHOLD INSECTICIDE / INSECTICIDE",
    "source": "australia",
-   "products": 224,
-   "registered_products": 187,
+   "products": 226,
+   "registered_products": 188,
    "row": 28
   },
   {
@@ -1722,8 +1722,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / INSECTICIDE / MISCELLANEOUS VETERINARY",
    "source": "australia",
-   "products": 37,
-   "registered_products": 35,
+   "products": 38,
+   "registered_products": 36,
    "row": 122
   },
   {
@@ -3906,8 +3906,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / MITICIDE",
    "source": "australia",
-   "products": 15,
-   "registered_products": 12,
+   "products": 17,
+   "registered_products": 14,
    "row": 278
   },
   {
@@ -4677,7 +4677,7 @@
    "category": "ACTIVE CONSTITUENT / VERTEBRATE POISON",
    "source": "australia",
    "products": 88,
-   "registered_products": 50,
+   "registered_products": 52,
    "row": 333
   },
   {
@@ -5068,8 +5068,8 @@
    "status_raw": "REGISTERED",
    "category": "HERBICIDE",
    "source": "australia",
-   "products": 43,
-   "registered_products": 30,
+   "products": 44,
+   "registered_products": 31,
    "row": 361
   },
   {
@@ -5278,8 +5278,8 @@
    "status_raw": "REGISTERED",
    "category": "ANAESTHETICS/ANALGESICS / ANALGESIC+MUSCULOSKELETAL",
    "source": "australia",
-   "products": 7,
-   "registered_products": 5,
+   "products": 6,
+   "registered_products": 4,
    "row": 376
   },
   {
@@ -5290,10 +5290,10 @@
    "cas_norm": "",
    "status": "مسجَّل",
    "status_raw": "REGISTERED",
-   "category": "ACTIVE CONSTITUENT / ANALGESIC+MUSCULOSKELETAL",
+   "category": "ACTIVE CONSTITUENT / ANAESTHETICS/ANALGESICS / ANALGESIC+MUSCULOSKELETAL",
    "source": "australia",
-   "products": 8,
-   "registered_products": 7,
+   "products": 9,
+   "registered_products": 8,
    "row": 377
   },
   {
@@ -6314,7 +6314,7 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / FUNGICIDE / MIXED FUNCTION PESTICIDE",
    "source": "australia",
-   "products": 41,
+   "products": 42,
    "registered_products": 30,
    "row": 450
   },
@@ -6440,8 +6440,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / FUNGICIDE / MIXED FUNCTION SEED TREAT",
    "source": "australia",
-   "products": 9,
-   "registered_products": 9,
+   "products": 10,
+   "registered_products": 10,
    "row": 459
   },
   {
@@ -6660,12 +6660,12 @@
    "cas": "",
    "cas_raw": "",
    "cas_norm": "",
-   "status": "غير مُسجَّل",
-   "status_raw": "NOT REGISTERED",
+   "status": "مسجَّل",
+   "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT",
    "source": "australia",
-   "products": 1,
-   "registered_products": 0,
+   "products": 2,
+   "registered_products": 1,
    "row": 475
   },
   {
@@ -7070,8 +7070,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / INSECTICIDE",
    "source": "australia",
-   "products": 100,
-   "registered_products": 81,
+   "products": 101,
+   "registered_products": 82,
    "row": 504
   },
   {
@@ -7406,8 +7406,8 @@
    "status_raw": "REGISTERED",
    "category": "ALGICIDE / DAIRY CLEANSER / DISINFECTANT",
    "source": "australia",
-   "products": 81,
-   "registered_products": 55,
+   "products": 82,
+   "registered_products": 56,
    "row": 528
   },
   {
@@ -8330,8 +8330,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HERBICIDE",
    "source": "australia",
-   "products": 139,
-   "registered_products": 114,
+   "products": 141,
+   "registered_products": 116,
    "row": 594
   },
   {
@@ -8694,8 +8694,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HERBICIDE",
    "source": "australia",
-   "products": 87,
-   "registered_products": 74,
+   "products": 88,
+   "registered_products": 75,
    "row": 620
   },
   {
@@ -10934,7 +10934,7 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / FUNGICIDE",
    "source": "australia",
-   "products": 11,
+   "products": 12,
    "registered_products": 9,
    "row": 780
   },
@@ -11802,8 +11802,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / INSECTICIDE / MITICIDE",
    "source": "australia",
-   "products": 23,
-   "registered_products": 19,
+   "products": 24,
+   "registered_products": 20,
    "row": 842
   },
   {
@@ -12026,8 +12026,8 @@
    "status_raw": "REGISTERED",
    "category": "HERBICIDE",
    "source": "australia",
-   "products": 142,
-   "registered_products": 127,
+   "products": 143,
+   "registered_products": 128,
    "row": 858
   },
   {
@@ -12334,8 +12334,8 @@
    "status_raw": "REGISTERED",
    "category": "GROWTH REGULATOR / HERBICIDE / INSECTICIDE",
    "source": "australia",
-   "products": 76,
-   "registered_products": 54,
+   "products": 77,
+   "registered_products": 55,
    "row": 880
   },
   {
@@ -12614,8 +12614,8 @@
    "status_raw": "REGISTERED",
    "category": "INSECTICIDE",
    "source": "australia",
-   "products": 2,
-   "registered_products": 2,
+   "products": 3,
+   "registered_products": 3,
    "row": 900
   },
   {
@@ -12838,8 +12838,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / INSECTICIDE",
    "source": "australia",
-   "products": 17,
-   "registered_products": 11,
+   "products": 20,
+   "registered_products": 14,
    "row": 916
   },
   {
@@ -13328,8 +13328,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / FUNGICIDE",
    "source": "australia",
-   "products": 9,
-   "registered_products": 6,
+   "products": 10,
+   "registered_products": 7,
    "row": 951
   },
   {
@@ -15065,7 +15065,7 @@
    "category": "ACTIVE CONSTITUENT / FUNGICIDE / INSECTICIDE",
    "source": "australia",
    "products": 7,
-   "registered_products": 6,
+   "registered_products": 3,
    "row": 1075
   },
   {
@@ -15610,8 +15610,8 @@
    "status_raw": "REGISTERED",
    "category": "A - Agricultural / ACTIVE CONSTITUENT / HOUSEHOLD INSECTICIDE",
    "source": "australia",
-   "products": 186,
-   "registered_products": 153,
+   "products": 188,
+   "registered_products": 155,
    "row": 1114
   },
   {
@@ -15722,7 +15722,7 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / INSECTICIDE",
    "source": "australia",
-   "products": 19,
+   "products": 20,
    "registered_products": 16,
    "row": 1122
   },
@@ -15834,8 +15834,8 @@
    "status_raw": "REGISTERED",
    "category": "HERBICIDE",
    "source": "australia",
-   "products": 22,
-   "registered_products": 18,
+   "products": 24,
+   "registered_products": 20,
    "row": 1130
   },
   {
@@ -16016,8 +16016,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HERBICIDE",
    "source": "australia",
-   "products": 47,
-   "registered_products": 36,
+   "products": 48,
+   "registered_products": 37,
    "row": 1143
   },
   {
@@ -16310,8 +16310,8 @@
    "status_raw": "REGISTERED",
    "category": "HERBICIDE",
    "source": "australia",
-   "products": 81,
-   "registered_products": 68,
+   "products": 82,
+   "registered_products": 69,
    "row": 1164
   },
   {
@@ -16352,7 +16352,7 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / FUNGICIDE / INSECTICIDE",
    "source": "australia",
-   "products": 82,
+   "products": 83,
    "registered_products": 66,
    "row": 1167
   },
@@ -16885,7 +16885,7 @@
    "category": "ACTIVE CONSTITUENT / FUNGICIDE / HOUSEHOLD INSECTICIDE",
    "source": "australia",
    "products": 4,
-   "registered_products": 4,
+   "registered_products": 1,
    "row": 1205
   },
   {
@@ -17080,7 +17080,7 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HERBICIDE",
    "source": "australia",
-   "products": 122,
+   "products": 123,
    "registered_products": 98,
    "row": 1219
   },
@@ -17487,7 +17487,7 @@
    "category": "HERBICIDE",
    "source": "australia",
    "products": 278,
-   "registered_products": 220,
+   "registered_products": 221,
    "row": 1248
   },
   {
@@ -17920,7 +17920,7 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HERBICIDE",
    "source": "australia",
-   "products": 27,
+   "products": 26,
    "registered_products": 21,
    "row": 1279
   },
@@ -18466,7 +18466,7 @@
    "status_raw": "REGISTERED",
    "category": "HOUSEHOLD INSECTICIDE / INSECTICIDE",
    "source": "australia",
-   "products": 21,
+   "products": 22,
    "registered_products": 9,
    "row": 1318
   },
@@ -19054,8 +19054,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / FUNGICIDE / HOUSEHOLD INSECTICIDE",
    "source": "australia",
-   "products": 345,
-   "registered_products": 271,
+   "products": 350,
+   "registered_products": 276,
    "row": 1360
   },
   {
@@ -19418,8 +19418,8 @@
    "status_raw": "REGISTERED",
    "category": "HOUSEHOLD INSECTICIDE / INSECTICIDE",
    "source": "australia",
-   "products": 16,
-   "registered_products": 13,
+   "products": 17,
+   "registered_products": 14,
    "row": 1386
   },
   {
@@ -19936,8 +19936,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / FUNGICIDE / MIXED FUNCTION SEED TREAT",
    "source": "australia",
-   "products": 6,
-   "registered_products": 6,
+   "products": 7,
+   "registered_products": 7,
    "row": 1423
   },
   {
@@ -21574,8 +21574,8 @@
    "status_raw": "REGISTERED",
    "category": "ADJUVANT / ANTIFOULING / BRANDING SUBSTANCE",
    "source": "australia",
-   "products": 1364,
-   "registered_products": 1022,
+   "products": 1369,
+   "registered_products": 1027,
    "row": 1540
   },
   {
@@ -22344,8 +22344,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / FUNGICIDE",
    "source": "australia",
-   "products": 11,
-   "registered_products": 9,
+   "products": 12,
+   "registered_products": 10,
    "row": 1595
   },
   {
@@ -22820,8 +22820,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HERBICIDE",
    "source": "australia",
-   "products": 62,
-   "registered_products": 47,
+   "products": 63,
+   "registered_products": 48,
    "row": 1629
   },
   {
@@ -22848,8 +22848,8 @@
    "status_raw": "REGISTERED",
    "category": "HERBICIDE",
    "source": "australia",
-   "products": 163,
-   "registered_products": 141,
+   "products": 165,
+   "registered_products": 143,
    "row": 1631
   },
   {
@@ -22862,8 +22862,8 @@
    "status_raw": "REGISTERED",
    "category": "HERBICIDE",
    "source": "australia",
-   "products": 80,
-   "registered_products": 66,
+   "products": 81,
+   "registered_products": 67,
    "row": 1632
   },
   {
@@ -23366,8 +23366,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / FUNGICIDE",
    "source": "australia",
-   "products": 44,
-   "registered_products": 38,
+   "products": 45,
+   "registered_products": 39,
    "row": 1668
   },
   {
@@ -23394,7 +23394,7 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / MOLLUSCICIDE",
    "source": "australia",
-   "products": 44,
+   "products": 45,
    "registered_products": 35,
    "row": 1670
   },
@@ -23632,7 +23632,7 @@
    "status_raw": "REGISTERED",
    "category": "INSECTICIDE / NEMATICIDE",
    "source": "australia",
-   "products": 28,
+   "products": 30,
    "registered_products": 22,
    "row": 1687
   },
@@ -23716,7 +23716,7 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / INSECTICIDE",
    "source": "australia",
-   "products": 44,
+   "products": 46,
    "registered_products": 38,
    "row": 1693
   },
@@ -23758,7 +23758,7 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / INSECTICIDE",
    "source": "australia",
-   "products": 22,
+   "products": 23,
    "registered_products": 18,
    "row": 1696
   },
@@ -24585,7 +24585,7 @@
    "category": "ALIMENTARY SYSTEM / VM - Veterinary Medicine",
    "source": "australia",
    "products": 32,
-   "registered_products": 25,
+   "registered_products": 26,
    "row": 1755
   },
   {
@@ -24822,8 +24822,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / IMMUNO+PARASITE+NUTRITION / PARASITICIDES",
    "source": "australia",
-   "products": 234,
-   "registered_products": 201,
+   "products": 239,
+   "registered_products": 206,
    "row": 1772
   },
   {
@@ -25102,8 +25102,8 @@
    "status_raw": "REGISTERED",
    "category": "FUNGICIDE / HERBICIDE / INSECTICIDE",
    "source": "australia",
-   "products": 315,
-   "registered_products": 245,
+   "products": 316,
+   "registered_products": 246,
    "row": 1792
   },
   {
@@ -26292,7 +26292,7 @@
    "status_raw": "REGISTERED",
    "category": "SURFACTANT / WETTING AGENT",
    "source": "australia",
-   "products": 13,
+   "products": 14,
    "registered_products": 10,
    "row": 1877
   },
@@ -27076,8 +27076,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / GROWTH REGULATOR / HERBICIDE",
    "source": "australia",
-   "products": 49,
-   "registered_products": 44,
+   "products": 50,
+   "registered_products": 45,
    "row": 1933
   },
   {
@@ -28532,7 +28532,7 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HOUSEHOLD INSECTICIDE",
    "source": "australia",
-   "products": 27,
+   "products": 29,
    "registered_products": 5,
    "row": 2037
   },
@@ -28588,8 +28588,8 @@
    "status_raw": "REGISTERED",
    "category": "HERBICIDE",
    "source": "australia",
-   "products": 29,
-   "registered_products": 23,
+   "products": 30,
+   "registered_products": 24,
    "row": 2041
   },
   {
@@ -28756,8 +28756,8 @@
    "status_raw": "REGISTERED",
    "category": "HERBICIDE / INSECTICIDE / PASTE",
    "source": "australia",
-   "products": 8,
-   "registered_products": 5,
+   "products": 9,
+   "registered_products": 6,
    "row": 2053
   },
   {
@@ -28770,8 +28770,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HERBICIDE",
    "source": "australia",
-   "products": 53,
-   "registered_products": 43,
+   "products": 54,
+   "registered_products": 44,
    "row": 2054
   },
   {
@@ -28854,8 +28854,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / EAR / HOUSEHOLD INSECTICIDE",
    "source": "australia",
-   "products": 259,
-   "registered_products": 159,
+   "products": 260,
+   "registered_products": 160,
    "row": 2060
   },
   {
@@ -30338,8 +30338,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / FUNGICIDE / MIXED FUNCTION PESTICIDE",
    "source": "australia",
-   "products": 140,
-   "registered_products": 115,
+   "products": 141,
+   "registered_products": 116,
    "row": 2166
   },
   {
@@ -30464,8 +30464,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HERBICIDE",
    "source": "australia",
-   "products": 60,
-   "registered_products": 44,
+   "products": 61,
+   "registered_products": 45,
    "row": 2175
   },
   {
@@ -30520,8 +30520,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / FUNGICIDE",
    "source": "australia",
-   "products": 87,
-   "registered_products": 69,
+   "products": 88,
+   "registered_products": 70,
    "row": 2179
   },
   {
@@ -30884,8 +30884,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HERBICIDE",
    "source": "australia",
-   "products": 128,
-   "registered_products": 94,
+   "products": 130,
+   "registered_products": 96,
    "row": 2205
   },
   {
@@ -31612,8 +31612,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HERBICIDE",
    "source": "australia",
-   "products": 63,
-   "registered_products": 53,
+   "products": 66,
+   "registered_products": 55,
    "row": 2257
   },
   {
@@ -32508,8 +32508,8 @@
    "status_raw": "REGISTERED",
    "category": "POOL CHLORINE",
    "source": "australia",
-   "products": 5,
-   "registered_products": 5,
+   "products": 6,
+   "registered_products": 6,
    "row": 2321
   },
   {
@@ -33222,8 +33222,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / INSECTICIDE / PARASITICIDES",
    "source": "australia",
-   "products": 20,
-   "registered_products": 14,
+   "products": 22,
+   "registered_products": 15,
    "row": 2372
   },
   {
@@ -33866,7 +33866,7 @@
    "status_raw": "REGISTERED",
    "category": "INSECTICIDE / MIXED FUNCTION PESTICIDE",
    "source": "australia",
-   "products": 11,
+   "products": 13,
    "registered_products": 11,
    "row": 2418
   },
@@ -34538,8 +34538,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HERBICIDE",
    "source": "australia",
-   "products": 46,
-   "registered_products": 35,
+   "products": 47,
+   "registered_products": 36,
    "row": 2466
   },
   {
@@ -34552,7 +34552,7 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HERBICIDE",
    "source": "australia",
-   "products": 32,
+   "products": 33,
    "registered_products": 22,
    "row": 2467
   },
@@ -35127,7 +35127,7 @@
    "category": "ACTIVE CONSTITUENT / FUNGICIDE / MISCELLANEOUS VETERINARY",
    "source": "australia",
    "products": 4,
-   "registered_products": 4,
+   "registered_products": 1,
    "row": 2508
   },
   {
@@ -35826,8 +35826,8 @@
    "status_raw": "REGISTERED",
    "category": "ACTIVE CONSTITUENT / HERBICIDE / PLANT REGULATOR",
    "source": "australia",
-   "products": 9,
-   "registered_products": 8,
+   "products": 10,
+   "registered_products": 9,
    "row": 2558
   },
   {
@@ -35868,8 +35868,8 @@
    "status_raw": "REGISTERED",
    "category": "HERBICIDE",
    "source": "australia",
-   "products": 12,
-   "registered_products": 12,
+   "products": 13,
+   "registered_products": 13,
    "row": 2561
   },
   {

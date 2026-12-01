@@ -164,3 +164,5 @@ cas_source) بقرار مستخدم معتمد، وبيانات eu/epa تبقى 
 > ولا يُصحَّح تلقائيًا، ولا يُستخدم كتطابق مؤكد عبر رقم CAS.
 
 | 2026-11-09 | eu + epa + epa-cancelled | تجديد دوري آلي كل 15 يومًا من المصادر الرسمية (EU: واجهة المفوضية v3؛ EPA: ملفات PPIS الخمسة): eu 1485 (بصمة `97eccbca4f6840079e6260ec944dc18a435ba3f7543515299ad4d4ec81ac852d`)، epa 1374 (بصمة `06017a0e1ecabcd0a7c542803bc979c8a0e606fa2800a06c698a06ac1b39cbba`)، epa-cancelled 1425 (بصمة `1ff9d6e087c78b3aa667699f68e3085bec2aa72b94ea9f9e1eb3314a41219b88`) | `scripts/build-eu.mjs` + `tools/build-epa-master.js --from-ppis` |
+
+| 2026-12-01 | eu + epa + epa-cancelled | تجديد دوري آلي كل 15 يومًا من المصادر الرسمية (EU: واجهة المفوضية v3؛ EPA: ملفات PPIS الخمسة): eu 1486 (بصمة `70bc0ebf8eefa7b6d8f93aeb117e24dcff4dfdaa4ea0115c2cbdecbf2bf2094d`)، epa 1368 (بصمة `bbf6559fd6945b2b7a3c20c9e60713b3e0c79b72321bf03489e6728485b2f225`)، epa-cancelled 1432 (بصمة `1d85cd3e245ad171af7208865aef4c156cde1c6682929c9f66ca0613790d62e5`) | `scripts/build-eu.mjs` + `tools/build-epa-master.js --from-ppis` |

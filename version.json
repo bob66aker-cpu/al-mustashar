@@ -1,15 +1,15 @@
 {
-  "version": "1.19.67",
-  "shell": "mustashar-v103",
-  "released": "2026-11-22",
-  "data_updated": "2026-11-08",
+  "version": "1.19.68",
+  "shell": "mustashar-v104",
+  "released": "2026-12-01",
+  "data_updated": "2026-12-01",
   "dataCheck": {
     "libya-248": "2026-09-27",
     "libya-500": "2026-10-03",
-    "eu": "2026-11-08",
-    "epa": "2026-11-08",
-    "epa-cancelled": "2026-11-08",
-    "canada": "2026-11-08",
-    "australia": "2026-11-08"
+    "eu": "2026-12-01",
+    "epa": "2026-12-01",
+    "epa-cancelled": "2026-12-01",
+    "canada": "2026-12-01",
+    "australia": "2026-12-01"
   }
 }

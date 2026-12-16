@@ -1,36 +1,36 @@
 {
  "schema": 1,
- "built": "2026-11-08",
+ "built": "2026-12-16",
  "dataCheck": {
-  "eu": "2026-11-08",
-  "epa": "2026-11-08",
-  "epa-cancelled": "2026-11-08",
-  "canada": "2026-11-08",
+  "eu": "2026-12-16",
+  "epa": "2026-12-16",
+  "epa-cancelled": "2026-12-16",
+  "canada": "2026-12-16",
   "australia": "2026-11-08"
  },
  "files": {
   "data/eu.json": {
-   "sha256": "97eccbca4f6840079e6260ec944dc18a435ba3f7543515299ad4d4ec81ac852d",
-   "bytes": 424294,
-   "rows": 1485
+   "sha256": "1d84b951e01c86ba264fce8cb3cc975f63f5750a3bdb0454de1f96b3bbb77c43",
+   "bytes": 424956,
+   "rows": 1487
   },
   "data/epa.json": {
-   "sha256": "06017a0e1ecabcd0a7c542803bc979c8a0e606fa2800a06c698a06ac1b39cbba",
-   "bytes": 698354,
-   "rows": 1374
+   "sha256": "49a94edfa1be24b0536744558cdf0523dd0fd852899577d93c208b308aba300e",
+   "bytes": 695384,
+   "rows": 1368
   },
   "data/epa-cancelled.json": {
-   "sha256": "1ff9d6e087c78b3aa667699f68e3085bec2aa72b94ea9f9e1eb3314a41219b88",
-   "bytes": 790039,
-   "rows": 1425
+   "sha256": "5b1d42b6f50322ff19b2493e820d2c513da856d144d45c92ccf7fb4a184c549c",
+   "bytes": 793788,
+   "rows": 1432
   },
   "data-optional/canada.json": {
-   "sha256": "42e5620112f8bc742a101a222acf4a46f3d323599169c75827859a70b09242f7",
-   "bytes": 456162,
-   "rows": 1318
+   "sha256": "e088b6e595bebb45a0a28da84c961eb53d80669219486400f779edb2763e215c",
+   "bytes": 467786,
+   "rows": 1347
   },
   "data-optional/canada.manifest.json": {
-   "sha256": "b1781f9ca6d1b54312933a05b7e195a1193296eeafbfd1aef12375fb59a9efe7",
+   "sha256": "e6ad8617353aaf735cca76a658866ea4ee02667cf23521d690c680a4e6a1a260",
    "bytes": 556
   },
   "data-optional/australia.json": {

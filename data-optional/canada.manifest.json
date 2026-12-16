@@ -5,8 +5,8 @@
  "license": "OGL-Canada",
  "license_url": "https://open.canada.ca/en/open-government-licence-canada",
  "attribution_en": "Contains information licensed under the Open Government Licence – Canada.",
- "retrieved_date": "2026-11-08",
- "count": 1318,
- "sha256": "42e5620112f8bc742a101a222acf4a46f3d323599169c75827859a70b09242f7",
+ "retrieved_date": "2026-12-16",
+ "count": 1347,
+ "sha256": "e088b6e595bebb45a0a28da84c961eb53d80669219486400f779edb2763e215c",
  "built_with": "scripts/build-canada.mjs"
 }

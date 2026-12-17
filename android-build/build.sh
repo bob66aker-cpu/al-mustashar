@@ -6,7 +6,7 @@ VER="$(node -p "require('./version.json').version")"
 # 1) web assets: everything the app serves, minus dev-only folders
 rsync -a --exclude='/.git' --exclude='/.github' --exclude='/_cap' --exclude='/android-build' --exclude='/tests' --exclude='/docs' \
   --exclude='/archive' --exclude='/tools' --exclude='/sources' --exclude='/config' --exclude='node_modules' --exclude='*.md' \
-  --exclude='/gallery' --exclude='/scripts' --exclude='/out*' ./ "$W/www/"
+  --exclude='/gallery' --exclude='/scripts' --exclude='/out*' --exclude='/*.apk' --exclude='/*.jks' ./ "$W/www/"
 # LIGHT=1 (for stores with a size limit, e.g. IzzyOnDroid 30 MB): keep the pest/disease photo gallery only for a few
 # priority crops; the rest of the gallery stays on the website. The gallery code already hides the section when a crop has no manifest.
 if [ "${LIGHT:-0}" = "1" ]; then

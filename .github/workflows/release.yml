@@ -1,0 +1,38 @@
+name: release
+# Publishes the already-built, owner-signed APK (branch apk-built) as a GitHub Release when a tag vX.Y.Z is pushed.
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: apk-built
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -e
+          VER="${TAG#v}"
+          test -f "out-apk/al-mustashar-${VER}.apk" || { echo "apk-built has no al-mustashar-${VER}.apk"; ls out-apk; exit 1; }
+          cp "out-apk/al-mustashar-${VER}.apk" al-mustashar.apk
+          HASH="$(sha256sum al-mustashar.apk | cut -d' ' -f1)"
+          echo "$HASH  al-mustashar.apk" > SHA256SUMS.txt
+          CERT="$(unzip -p al-mustashar.apk 'META-INF/*.RSA' | openssl pkcs7 -inform DER -print_certs 2>/dev/null | openssl x509 -noout -fingerprint -sha256 2>/dev/null | cut -d= -f2)"
+          echo "certificate: $CERT"
+          case "$CERT" in D9:93:19:19*) ;; *) echo "refusing: APK is not signed with the original release key"; exit 1;; esac
+          {
+            echo "Android APK of the Agricultural Advisor (Al-Mustashar Al-Zira'i), version ${VER}. Free, works offline. Package ly.almustashar.app."
+            echo
+            echo "Signed with the project's original release key. Certificate SHA-256: ${CERT}"
+            echo
+            echo "APK SHA-256: ${HASH}"
+            echo
+            echo "Install: download al-mustashar.apk, open it, and allow installation from this source if Android asks. Licensed under AGPL v3."
+          } > notes.md
+          gh release create "$TAG" al-mustashar.apk SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --title "Al-Mustashar Al-Zira'i ${VER} (Android APK)" --notes-file notes.md

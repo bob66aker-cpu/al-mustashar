@@ -85,10 +85,15 @@ async function main() {
     log('  using local bundle: ' + ZIP_LOCAL + ' (' + buf.length + ' B)');
   } else {
     log('  downloading ' + ZIP_URL + ' …');
-    const res = await fetch(ZIP_URL, { redirect: 'follow' });
+    /* A browser-like User-Agent: the source's firewall may answer Node's default agent with an HTML page instead of the zip. */
+    const res = await fetch(ZIP_URL, { redirect: 'follow', headers: { 'User-Agent': 'Mozilla/5.0 (compatible; AlMustashar-datarefresh/1.0)', 'Accept': 'application/zip,*/*' } });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     buf = Buffer.from(await res.arrayBuffer());
-    log('  downloaded ' + buf.length + ' B');
+    log('  downloaded ' + buf.length + ' B, content-type ' + res.headers.get('content-type'));
+    if (buf.slice(0, 2).toString('latin1') !== 'PK') {
+      /* Not a zip: say what the server actually sent, so the next failure explains itself. */
+      throw new Error('source did not return a zip (content-type ' + res.headers.get('content-type') + ', ' + buf.length + ' B, starts: ' + JSON.stringify(buf.slice(0, 120).toString('utf8').replace(/\s+/g, ' ')) + ')');
+    }
   }
 
   const files = unzip(buf);

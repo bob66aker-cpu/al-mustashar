@@ -152,8 +152,12 @@ for (const [k, rows] of Object.entries(DBS)) {
     }
   }
 }
-check('CAS checksum failures stable at known count (report-only, never corrected)',
-  failures.length === CAS_FAIL_KNOWN, failures.length + ' — ' + failures.slice(0, 3).join(' | '));
+/* 2026-12-27: international databases refresh automatically (owner decision), so an official source may legitimately add a
+ * CAS that fails the check digit. Those stay report-only (never corrected). The test still fails if a Libya row fails
+ * the check, or if the count surges (> known + 10), which would signal a broken parse rather than a source quirk. */
+check('CAS checksum failures: none in Libya rows, international report-only (surge alarm at known + 10)',
+  !failures.some(function (f) { return /^libya/.test(f); }) && failures.length <= CAS_FAIL_KNOWN + 10,
+  failures.length + ' — ' + failures.slice(0, 3).join(' | '));
 console.log('  failures: ' + JSON.stringify(failures));
 
 console.log('\n==============================');

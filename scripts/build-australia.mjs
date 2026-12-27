@@ -92,7 +92,7 @@ async function main() {
     log('  downloaded ' + buf.length + ' B, content-type ' + res.headers.get('content-type'));
     if (buf.slice(0, 2).toString('latin1') !== 'PK') {
       /* Not a zip: say what the server actually sent, so the next failure explains itself. */
-      throw new Error('source did not return a zip (content-type ' + res.headers.get('content-type') + ', ' + buf.length + ' B, starts: ' + JSON.stringify(buf.slice(0, 120).toString('utf8').replace(/\s+/g, ' ')) + ')');
+      throw new Error('source did not return a zip (content-type ' + res.headers.get('content-type') + ', ' + buf.length + ' B, starts: ' + JSON.stringify(buf.slice(0, 1300).toString('utf8').replace(/\s+/g, ' ')) + ')');
     }
   }
 

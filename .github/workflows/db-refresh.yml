@@ -1,7 +1,8 @@
 # دورة تحديث قواعد البيانات الدولية كل 15 يومًا (1 و16 من كل شهر).
 # الملف في الفرع الافتراضي main لأن GitHub لا يشغّل الجدولة إلا منه، لكنه يسحب كود فرع V2 ويعمل عليه،
 # ويدفع فرع data-refresh/<التاريخ> ثم يفتح issue برابط المقارنة (وطلب دمج إن سمح إعداد المستودع).
-# لا يدمج ولا ينشر أبدًا. القواعد الليبية مستثناة.
+# التحديث الدولي تلقائي بتفويض المالك (2026-12-27): إن نجحت الاختبارات وفحوص السلامة يُدمج في V2 ويُنشر الموقع،
+# فيلتقطه التطبيق من الموقع؛ وإلا يبقى فرعًا للمراجعة مع issue. القواعد الليبية مستثناة تمامًا ولا تُحدَّث إلا يدويًا من المالك.
 #  - كندا وأستراليا: scripts/build-canada.mjs و build-australia.mjs
 #  - EU: scripts/build-eu.mjs (واجهة المفوضية الرسمية v3)
 #  - EPA: ملفات PPIS الخمسة الرسمية ثم tools/build-epa-master.js --from-ppis
@@ -55,11 +56,15 @@ jobs:
           if [ -n "$CH" ]; then node scripts/rebaseline-intl.mjs $CH; fi
           if ! git diff --quiet -- data; then node scripts/bump-shell.mjs; fi
       - name: Verify
+        id: verify
+        continue-on-error: true
         run: |
+          set -o pipefail
           node tests/verify.mjs | tail -3
           node tests/data-health.test.mjs | tail -2
           node tests/data-packs.test.mjs | tail -2
-      - name: Push review branch and open PR/issue (never merges)
+          node tests/data-integrity.test.mjs | tail -2
+      - name: Push, then auto-merge into V2 only if every safety gate passes
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -71,9 +76,21 @@ jobs:
             git commit -q -m "data: 15-day refresh $D (international only; Libya untouched)"
             git push -f origin "data-refresh/$D"; BRANCH="data-refresh/$D"
             SUMMARY="$(git diff --stat HEAD~1 | tail -1)"
-            gh pr create --base "$V2" --title "data: 15-day refresh $D" --body "Built from official sources. Review diff counts before merging. Libya excluded." || echo "PR creation not permitted; see compare link in the issue"
+            # Safety gates for automatic publishing: tests green, Libya files untouched, no database shrinks by more than 20%.
+            GATE="ok"
+            [ "${{ steps.verify.outcome }}" = "success" ] || GATE="tests failed"
+            if git diff --name-only HEAD~1 | grep -qi 'libya'; then GATE="Libya file touched"; fi
+            git show HEAD~1:data/remote-manifest.json > /tmp/old-manifest.json
+            node -e "const o=require('/tmp/old-manifest.json').files,n=require('./data/remote-manifest.json').files;for(const k in n){if(n[k].rows&&o[k]&&o[k].rows&&n[k].rows<0.8*o[k].rows){console.log('SHRINK '+k+' '+o[k].rows+'->'+n[k].rows);process.exit(1)}}" || GATE="a database shrank by more than 20%"
+            if [ "$GATE" = "ok" ] && git push origin "HEAD:refs/heads/$V2"; then
+              MERGED="AUTO-MERGED into $V2 and deployed (all gates passed: tests, Libya untouched, no shrink)."
+            else
+              MERGED="NOT merged automatically (${GATE}). Needs a manual look."
+              gh pr create --base "$V2" --title "data: 15-day refresh $D" --body "Auto-merge gate: ${GATE}. Review diff counts before merging. Libya excluded." || echo "PR creation not permitted; see compare link in the issue"
+            fi
           fi
           BODY="Refresh $D. Built OK: $(tr '\n' ' ' < /tmp/ok.txt). FAILED (kept as-is, not stamped): ${FAILED:-none}.
+          ${MERGED:-No changes to merge.}
           $SUMMARY"
           [ -n "$BRANCH" ] && BODY="$BODY
 

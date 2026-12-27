@@ -519,7 +519,7 @@
     'data/libya-500.json':     '08b852cb1ac8f438e5f960936bae9b525ec8057ff5e3f61cd1062f44ba23ae14',
     'data/eu.json':            '6302910ab86104b79be0518a363235e32575a60dcece1713583fb084abb06f37',
     'data/epa.json':           '8e15ffc0671994404801120f7fd6c58ce1e2855add4e1e37aaa5d8aa6e667f54',
-    'data/epa-cancelled.json': '93d3c0a28293451e4bb356f632191da6c8d7a249bb6124a98dbfb3ad071f0824',
+    'data/epa-cancelled.json': '047a33cbc931030b69bb24c530d698a39b0d6c65c4557d961269184969325901',
     'data/reference.json':      'f370145a0016cc14a1352305b3f4c53222a88f83b4e9277ad11aacb92b0d5924'
   };
 

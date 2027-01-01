@@ -1,5 +1,5 @@
 {
-  "_comment": "Immutable baseline of the database files. tests/verify.mjs recomputes SHA-256 and row counts and fails if anything changed. Do not edit these values unless the user deliberately replaces a source file. epa.json + epa-cancelled.json rebuilt 2026-09-23 by tools/build-epa-master.js from sources/EPA_Master/EPA_Master.xlsx (EPA Master / PPIS, 5 official EPA files, full reads) — see docs/data-provenance.md sections 4-5. | 2026-09-27: libya-248/500 resha after the approved documented CAS-correction round (cas_raw/cas_corrected/cas_source; docs/data-provenance.md). | 2026-09-27 (2): libya-248/500 resha after the second approved CAS round (2 more decree repairs, stereo flag + (R) descriptor, documented candidate numbers, 248 information notes/duplicate marks — no official CAS value changed; docs/data-provenance.md). | 2026-12-27 15-day refresh (automated): epa-cancelled rebaselined by scripts/rebaseline-intl.mjs after the approved periodic update; Libya untouched.",
+  "_comment": "Immutable baseline of the database files. tests/verify.mjs recomputes SHA-256 and row counts and fails if anything changed. Do not edit these values unless the user deliberately replaces a source file. epa.json + epa-cancelled.json rebuilt 2026-09-23 by tools/build-epa-master.js from sources/EPA_Master/EPA_Master.xlsx (EPA Master / PPIS, 5 official EPA files, full reads) — see docs/data-provenance.md sections 4-5. | 2026-09-27: libya-248/500 resha after the approved documented CAS-correction round (cas_raw/cas_corrected/cas_source; docs/data-provenance.md). | 2026-09-27 (2): libya-248/500 resha after the second approved CAS round (2 more decree repairs, stereo flag + (R) descriptor, documented candidate numbers, 248 information notes/duplicate marks — no official CAS value changed; docs/data-provenance.md). | 2027-01-01 15-day refresh (automated): epa, epa-cancelled rebaselined by scripts/rebaseline-intl.mjs after the approved periodic update; Libya untouched.",
   "files": {
     "data/libya-248.json": {
       "sha256": "b6850e0381fda847b0bc4b30096d35847b91e626587647dd79ef80ea04cbacd5",
@@ -14,11 +14,11 @@
       "rows": 1487
     },
     "data/epa.json": {
-      "sha256": "8e15ffc0671994404801120f7fd6c58ce1e2855add4e1e37aaa5d8aa6e667f54",
+      "sha256": "06669814c10c1429a2b1c967dd184b8b0c7ee07cbe2e44eafd5988ba7fe12945",
       "rows": 1368
     },
     "data/epa-cancelled.json": {
-      "sha256": "a35e963e2b80038fc4acf3cde39e4e52acd00f7114dbd658e2d589c608621f85",
+      "sha256": "81a0b029b96a8b9157a01af6def5d68951de176639d5b898350f70df1935d4bc",
       "rows": 1432
     }
   },

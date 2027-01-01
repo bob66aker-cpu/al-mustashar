@@ -172,3 +172,5 @@ cas_source) بقرار مستخدم معتمد، وبيانات eu/epa تبقى 
 | 2026-12-27 | epa-cancelled | تجديد دوري آلي كل 15 يومًا من المصادر الرسمية (EU: واجهة المفوضية v3؛ EPA: ملفات PPIS الخمسة): epa-cancelled 1432 (بصمة `047a33cbc931030b69bb24c530d698a39b0d6c65c4557d961269184969325901`) | `scripts/build-eu.mjs` + `tools/build-epa-master.js --from-ppis` |
 
 | 2026-12-27 | epa-cancelled | تجديد دوري آلي كل 15 يومًا من المصادر الرسمية (EU: واجهة المفوضية v3؛ EPA: ملفات PPIS الخمسة): epa-cancelled 1432 (بصمة `a35e963e2b80038fc4acf3cde39e4e52acd00f7114dbd658e2d589c608621f85`) | `scripts/build-eu.mjs` + `tools/build-epa-master.js --from-ppis` |
+
+| 2027-01-01 | epa + epa-cancelled | تجديد دوري آلي كل 15 يومًا من المصادر الرسمية (EU: واجهة المفوضية v3؛ EPA: ملفات PPIS الخمسة): epa 1368 (بصمة `06669814c10c1429a2b1c967dd184b8b0c7ee07cbe2e44eafd5988ba7fe12945`)، epa-cancelled 1432 (بصمة `81a0b029b96a8b9157a01af6def5d68951de176639d5b898350f70df1935d4bc`) | `scripts/build-eu.mjs` + `tools/build-epa-master.js --from-ppis` |

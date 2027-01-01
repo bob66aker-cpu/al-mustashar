@@ -3,7 +3,7 @@
   "key": "epa",
   "name": "USA / EPA",
   "count": 1368,
-  "built": "2026-12-27",
+  "built": "2027-01-01",
   "source": "EPA PPIS (www3.epa.gov/pesticides/PPISdata) — 5 official files, automated rebuild",
   "built_from_workbook_date": "2026-09-22",
   "verification": {
@@ -19271,7 +19271,7 @@
    "shared_cas_count": 1,
    "status": "مسموح",
    "status_raw": "له تسجيل نشط واحد على الأقل",
-   "active_registrations": 52,
+   "active_registrations": 53,
    "cancelled_registrations": 1,
    "source": "EPA Master (PPIS)",
    "row": 1133
